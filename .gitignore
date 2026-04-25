@@ -1,0 +1,22 @@
+# C++ build
+cpp_engine/build/
+*.o
+*.out
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Data
+data/
+*.csv
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+
+# Docker
+*.log
